@@ -1,0 +1,7 @@
+Plaintext
+
+pandas
+numpy
+matplotlib
+seaborn
+ipykernel
